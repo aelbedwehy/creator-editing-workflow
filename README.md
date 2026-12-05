@@ -4,26 +4,22 @@ Edit videos for different creators in [HyperFrames](https://hyperframes.heygen.c
 A creator module holds their editing preferences and can have several themes for typography,
 captions, layers, pacing and motion.
 
-## Start with one link
+## Set up from one link
 
-Send this repository link to Claude Code:
+Paste the [setup link](https://raw.githubusercontent.com/aelbedwehy/creator-editing-workflow/main/START.md)
+into **Claude Code running on the computer that will edit the videos**. The guide tells the agent
+how to download the workflow and run setup. Claude Code may show its normal terminal permission
+prompt. A browser chat can read the guide and needs a local agent to install software on your PC.
+
+For recurring use, you can install the Claude Code plugin once:
 
 ```text
-https://github.com/aelbedwehy/creator-editing-workflow
+/plugin install creator-editing-workflow --marketplace aelbedwehy/creator-editing-workflow
 ```
 
-Then say:
-
-> Install and use the `creator-editing-workflow` plugin from this repository. Read its `START.md`,
-> run the automatic setup for this computer, load all creator modules and editing references, and
-> continue until the final `READY — Editing Workflow is ready to use.` line. Do not ask me to
-> install tools or choose setup options. If this is Claude Chat without a local terminal, tell me
-> that Claude Code or Cowork on this computer is required and give me the exact next action.
-
-Claude Code can install the plugin with the repository marketplace. If the folder is already open,
-the same prompt starts setup directly. The plugin reads [AGENTS.md](AGENTS.md) and [START.md](START.md).
-The [workflow ZIP](https://github.com/aelbedwehy/creator-editing-workflow/archive/refs/heads/main.zip)
-is available when a local copy is needed.
+Then run `/creator-editing-workflow:setup-workflow`. If you already have the workflow folder open
+in Claude Code or Codex, say **«ابدأ تحميل الموديولز»**. You can also download the
+[workflow ZIP](https://github.com/aelbedwehy/creator-editing-workflow/archive/refs/heads/main.zip).
 
 ## Edit and save styles
 

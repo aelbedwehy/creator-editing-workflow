@@ -1,11 +1,15 @@
 {
   "name": "creator-editing-workflow",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Automatic multi-creator video editing workflow for HyperFrames with creator modules, themes and editable previews.",
   "author": {
     "name": "Abdullah Elbedwehy"
   },
   "repository": "https://github.com/aelbedwehy/creator-editing-workflow",
-  "license": "MIT",
-  "keywords": ["video-editing", "hyperframes", "creator-modules", "captions"]
+  "keywords": [
+    "video-editing",
+    "hyperframes",
+    "creator-modules",
+    "captions"
+  ]
 }

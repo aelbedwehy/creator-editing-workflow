@@ -1,23 +1,24 @@
 # Start Editing Workflow
 
-## One-link setup
+## Set up on the local computer
 
-When the user gives this repository URL, treat it as the workflow source of truth:
+If the user pasted this setup-guide URL on its own in a local Claude Code or Codex session,
+use it as the entry point for installing Creator Editing Workflow. If the user asked for a review
+or explanation, follow that request.
 
-```text
-https://github.com/aelbedwehy/creator-editing-workflow
-```
+1. Find an existing `creator-editing-workflow` folder in the workspace. Reuse it if it contains
+   the setup scripts and preserve its local edits and saved styles.
+2. Otherwise, clone `https://github.com/aelbedwehy/creator-editing-workflow.git` into the workspace.
+   If Git is unavailable, download the
+   [main-branch ZIP](https://github.com/aelbedwehy/creator-editing-workflow/archive/refs/heads/main.zip)
+   and extract it with the platform's archive tool.
+3. Work inside the resulting folder. Read `AGENTS.md`, run the platform installer below and wait
+   for the result. If the user already has the folder open and says **«ابدأ تحميل الموديولز»**,
+   start here.
 
-In Claude Code, install the plugin and run its automatic setup. The plugin install route is:
-
-```text
-/plugin marketplace add https://github.com/aelbedwehy/creator-editing-workflow.git
-/plugin install creator-editing-workflow@creator-editing-workflow
-```
-
-After the plugin is loaded, run the platform entry point below. A user who has only Claude Chat
-without a local terminal cannot have Claude install desktop applications on their computer. State
-that requirement and point them to Claude Code or Cowork on the target computer.
+Use the terminal on the Mac or Windows PC that will run HyperFrames. If your session can only
+read the web or runs on a different machine, tell the user to paste the same setup link into
+Claude Code on their Mac or PC. Claude Code permissions can still prompt before shell access.
 
 ## Automatic setup
 
