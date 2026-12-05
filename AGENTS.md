@@ -1,6 +1,6 @@
 # Creator Editing Workflow
 
-An agent workflow for editable HyperFrames projects across content creators. Its setup and edit
+An agent workflow for editable HyperFrames projects across content creators. It is also packaged as a Claude Code plugin in [.claude-plugin/](.claude-plugin/). Its setup and edit
 entry points are documented in [START.md](START.md). Use the tool launcher to run checks, preview,
 and export. Editable projects live in `projects/` and requested exports in `exports/`.
 
