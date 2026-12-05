@@ -1,0 +1,41 @@
+/* Diet & Cheat — public caption preset.
+   Two lines: small sky-blue lead line on top, big yellow→amber punch line below.
+   Use in HyperFrames compositions: <div class="dnc-caption"><span class="dnc-lead">قالت</span><span class="dnc-punch">في كتابها</span></div> */
+
+@font-face { font-family: "Alexandria"; src: url("fonts/Alexandria-Variable.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+
+.dnc-caption {
+  direction: rtl;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.02em;
+  font-family: "Alexandria", sans-serif;
+  font-weight: 800;
+  line-height: 1.05;
+  text-align: center;
+  white-space: nowrap;
+  font-size: 120px;              /* punch line on a 1080×1920 frame; scale with the frame */
+}
+
+.dnc-lead,
+.dnc-punch {
+  display: block;
+  padding: 0.15em 0.1em 0.3em;                       /* keep dots and descenders inside the gradient */
+  margin: -0.15em 0 -0.3em;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-stroke: 0.018em #051217;              /* hairline near-black outline */
+  paint-order: stroke fill;
+  filter: drop-shadow(0 0 0.06em rgba(5, 18, 23, 0.7)) drop-shadow(0 0.03em 0.04em rgba(5, 18, 23, 0.5));
+}
+
+.dnc-lead {                                           /* sky-blue lead line */
+  font-size: 0.55em;
+  background-image: linear-gradient(180deg, #82C2E4 0%, #67B1DB 50%, #4D98C3 100%);
+}
+
+.dnc-punch {                                          /* yellow → amber punch line */
+  background-image: linear-gradient(180deg, #F7E960 0%, #F5DA56 35%, #F2C448 70%, #EEAE3E 100%);
+}
